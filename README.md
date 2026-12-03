@@ -35,7 +35,7 @@
 
 ## MDCx-diy 是什么
 
-MDCx-diy 是一个桌面工具，自动从 37 个网站抓取视频文件的元数据（标题、演员、封面、简介等），生成标准的 .nfo 文件和整理好的文件夹，给 Emby、Jellyfin、Kodi 这类媒体服务器直接用。
+MDCx-diy 是一个桌面工具，自动从 39 个网站抓取视频文件的元数据（标题、演员、封面、简介等），生成标准的 .nfo 文件和整理好的文件夹，给 Emby、Jellyfin、Kodi 这类媒体服务器直接用。
 
 一句话：把一堆乱七八糟的视频文件，变成媒体服务器能认的整齐资料库。
 
@@ -45,7 +45,7 @@ MDCx-diy 是一个桌面工具，自动从 37 个网站抓取视频文件的元�
 - 使用说明与常见问题：见本仓库 [Wiki](../../wiki)。
 - 问题反馈：请使用 [Issue 模板](../../issues/new/choose)，一个议题说一件事，附现象、影响与复现步骤。
 - 使用 AI 工具辅助撰写 Issue 或 PR 的，请阅读并按 [.github/AI_POLICY.md](.github/AI_POLICY.md) 披露使用程度；是否采纳以代码与复现证据为准。
-
+- 交流：可到好心网友帮助搭建的平台进行交流，谢谢！ https://t.me/mdcxdiy
 ## 上游项目
 
 * [sqzw-x/mdcx](https://github.com/sqzw-x/mdcx) — mdcx 项目前身，当前维护状态见其原仓库
